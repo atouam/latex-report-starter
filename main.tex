@@ -1,0 +1,27 @@
+\documentclass[12pt,a4paper]{report}
+
+% Packages, bibliography, and project-wide settings.
+\input{preamble}
+
+\begin{document}
+
+
+\hypersetup{pageanchor=false}
+\input{frontpage}
+
+\begin{abstract}
+    \lipsum[1]
+\end{abstract}
+
+\pagenumbering{roman}
+\hypersetup{pageanchor=true}
+\tableofcontents
+
+\clearpage
+\pagenumbering{arabic}
+
+\input{sections/introduction}
+
+% \printbibliography[heading=bibintoc]
+
+\end{document}
